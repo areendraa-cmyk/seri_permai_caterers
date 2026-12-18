@@ -105,7 +105,7 @@
             <p>
                 To provide a convenient and organised catering
                 experience while helping customers find suitable
-                food selections and packages for their special events.
+                food selections with discounted price and packages for their special events.
             </p>
 
         </section>
